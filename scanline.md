@@ -12,41 +12,32 @@ var palette = 0;
 
 function addLight() {
 
- for (i = 0; i < 16; i++) {
+  for (i = 0; i < 16; i++) {
  
-	 for (j = 0; j < 2; j++) {
-		
-  	poke(ADDR+(i*3)+j, palette);
-			
-  }
+    for (j = 0; j < 2; j++) {
+      poke(ADDR+(i*3)+j, palette);
+    }
 
   palette = palette + 1;
 
- }
-		
+ }	
 }
 
 function scanline(scnline) {
 
-	if (scnline % 8 == 0) {
-	
- 	addLight();
- 
-	}
-
+  if (scnline % 8 == 0) {	
+    addLight();
+  }
 }
 
 function init() {
 
-	// draw 16 vertical rects with each
-	// color of the palette
+  // draw 16 vertical rects with each
+  // color of the palette
 
- for (var i = 0; i < 16; i++) {
-	
- 	rect(i*15, 0, 15, 240, i);
-
- }
-
+  for (var i = 0; i < 16; i++) {
+    rect(i*15, 0, 15, 240, i);
+  }
 }
 
 init();
