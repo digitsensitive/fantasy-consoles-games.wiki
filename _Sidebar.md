@@ -1,8 +1,8 @@
 * API
   * [TIC](https://github.com/digitsensitive/tic-80.js/wiki/TIC)
   * [scanline](https://github.com/digitsensitive/tic-80.js/wiki/scanline)
-  * [btn](btn)
-  * [btnp](btnp)
+  * [btn]()
+  * [btnp]()
   * [clip](clip)
   * [cls](https://github.com/digitsensitive/tic-80.js/wiki/cls)
   * [circ](circ)
