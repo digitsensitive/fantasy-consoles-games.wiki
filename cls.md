@@ -7,7 +7,7 @@
 Example limited to the colors from [0-15].
 If you use another number (not limit), you will see a special fill pattern.
 
-```
+``` js
 // cls demo
 
 var c = 0;
