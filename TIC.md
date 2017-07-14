@@ -16,11 +16,5 @@ function TIC() {
 
 ## TypeScript
 ``` ts
-// TIC demo in TypeScript
-
-function TIC() {
-
-  // put your stuff here
-
-}
+Coming soon.
 ```
