@@ -1,1 +1,1 @@
-[cls](https://github.com/digitsensitive/tic-80.js/blob/master/wiki/api/cls.md)
+[cls](https://github.com/digitsensitive/tic-80.js/wiki/cls)
