@@ -5,6 +5,8 @@
 ## Javascript
 
 ``` js
+// TIC demo in javascript
+
 function TIC() {
 
   // put your stuff here
@@ -14,6 +16,8 @@ function TIC() {
 
 ## TypeScript
 ``` ts
+// TIC demo in TypeScript
+
 function TIC() {
 
   // put your stuff here
