@@ -8,24 +8,24 @@ Example limited to the colors from [0-15].
 If you use another number (not limit), you will see a special fill pattern.
 
 ``` js
-// cls demo
+// cls demo in javascript
 
 var c = 0;
 
 function TIC() {
 
-  // Use Up/Down to change color
+  // use up or down to change color
   if (btnp(0) & c < 16) { c = c + 1; }
   if (btnp(1) & c > -1) { c = c - 1; }
 
-  // Clear with the color
+  // clear with the color
   cls(c);
 
-  // Make a background for the text
+  // make a background for the text
   rect(0, 0, 240, 8, 0);
 
-  // Ouput a text with function call
-  print("cls("+c+")  --Use Up/Down to change color");
+  // output a text with function call
+  print("cls("+c+")  --Use Up or Down to change color");
 
 }
 ```
