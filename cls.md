@@ -15,8 +15,8 @@ var c = 0;
 function TIC() {
 
   // use up or down to change color
-  if (btnp(0) & c < 16) { c++; }
-  if (btnp(1) & c > -1) { c--; }
+  if (btnp(0) & c<15) { c++; }
+  if (btnp(1) & c>0) { c--; }
 
   // clear with the color
   cls(c);
