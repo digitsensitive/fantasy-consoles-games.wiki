@@ -1,4 +1,4 @@
-# scanline
+# trace
 [Official API](https://github.com/nesbox/tic.computer/wiki/trace)
 
 
