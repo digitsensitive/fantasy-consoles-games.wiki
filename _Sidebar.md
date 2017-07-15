@@ -30,5 +30,5 @@
   * [spr]
   * [sync]
   * [time]
-  * [trace]
+  * [trace](https://github.com/digitsensitive/tic-80.js/wiki/trace)
   * [tri]
