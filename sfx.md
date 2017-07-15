@@ -7,8 +7,6 @@
 ``` js
 // sfx demo in javascript
 
-
-
 function TIC() {
 
  sfx(0);
