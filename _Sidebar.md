@@ -26,7 +26,7 @@
   * [print]
   * [rect]
   * [rectb]
-  * [sfx]
+  * [sfx](https://github.com/digitsensitive/tic-80.js/wiki/sfx)
   * [spr]
   * [sync]
   * [time]
